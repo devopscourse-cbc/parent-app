@@ -1,3 +1,4 @@
 [submodule "libs/utils"]
 	path = libs/utils
 	url = git@github.com:devopscourse-cbc/utils-lib.git
+	branch = main
